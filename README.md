@@ -2,13 +2,13 @@
 
 App iOS con **SwiftUI** y **MVVM** que busca recetas en la API pública de **TheMealDB** y guarda tus recetas favoritas en **Cloud Firestore**, sincronizadas en **tiempo real**.
 
+
 ## Integrantes
 
-
 | Código | Apellidos y nombres |
-
+|---|---|
 | i202507423 | Rodriguez Ramos, Joahn Roosevelt |
-| i202501733 | Cruzado Inchaustegui Sherman Robert |
+| i202501733 | Cruzado Inchaustegui, Sherman Robert |
 
 
 
